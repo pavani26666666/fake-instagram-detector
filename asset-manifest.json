@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fake-instagram-detector/static/css/main.abcf6524.css",
+    "main.js": "/fake-instagram-detector/static/js/main.b97f0c95.js",
+    "index.html": "/fake-instagram-detector/index.html",
+    "main.abcf6524.css.map": "/fake-instagram-detector/static/css/main.abcf6524.css.map",
+    "main.b97f0c95.js.map": "/fake-instagram-detector/static/js/main.b97f0c95.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.abcf6524.css",
+    "static/js/main.b97f0c95.js"
+  ]
+}
